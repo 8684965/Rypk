@@ -1,8 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "minVersionCode": 15,
+  "versionCode": 17,
+  "versionName": "2.4.1",
+  "minVersionCode": 17,
   "force": false,
-  "apkUrl": "https://fastly.jsdelivr.net/gh/8684965/Rypk@main/souke.apk",
-  "notes": "新增版本强制更新校验；其余答题、签到、刷课、积分逻辑均未改动。"
+  "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
+  "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
+  "notes": "版本更新（测试强制更新流程）。"
 }
