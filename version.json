@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "2.4.1",
-  "minVersionCode": 17,
+  "versionCode": 18,
+  "versionName": "2.5",
+  "minVersionCode": 18,
   "force": false,
   "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
   "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
-  "notes": "版本更新（测试强制更新流程）。"
+  "notes": "主界面改为固定铺满一屏：压缩卡片与按钮间距，去掉整页上下滚动，日志区自动撑满剩余空间。"
 }
