@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "3.3",
-  "minVersionCode": 26,
+  "versionCode": 27,
+  "versionName": "3.3.5",
+  "minVersionCode": 27,
   "force": false,
   "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
   "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
-  "notes": "正式版 3.3：看课支持通知栏保活（退后台/锁屏继续，结束自动消失）；新增「我的」页（部门、本月积分排行、学时学分、今日考试得分等）；顶部显示今日答题得分与今日积分；按网页姓名激活，答题与签到永久免费。"
+  "notes": "版本更新测试：3.3.5（功能与 3.3 完全一致，仅刷新版本号）"
 }
