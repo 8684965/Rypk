@@ -1,14 +1,14 @@
 {
-  "versionCode": 30,
-  "versionName": "3.3.8",
+  "versionCode": 31,
+  "versionName": "3.3.9",
   "minVersionCode": 28,
   "force": false,
   "releaseDate": "2026-12-30",
   "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
   "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
-  "notes": "统一版本发布标识，强制更新页展示与目标版本一致的更新清单。",
+  "notes": "新增左右滑动切换「答题 / 看课 / 我的」页面，底部标签点击照常保留。",
   "changelog": [
-    {"type": "优化", "text": "统一版本发布标识与强制更新页展示逻辑，升级前可准确核对目标版本及变更明细。"},
-    {"type": "优化", "text": "版本更新说明由发布配置统一维护，后续版本迭代无需修改程序即可同步展示变更内容。"}
+    {"type": "新增", "text": "支持在「答题 / 看课 / 我的」三页间左右滑动切换，底部标签点击方式保持不变。"},
+    {"type": "优化", "text": "滑动手势增加方向判定，与日志区及「我的」页的上下滚动互不干扰；全屏日志或扫码浮层打开时不触发切页。"}
   ]
 }
