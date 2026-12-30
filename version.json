@@ -1,9 +1,14 @@
 {
-  "versionCode": 28,
-  "versionName": "3.3.6",
+  "versionCode": 29,
+  "versionName": "3.3.7",
   "minVersionCode": 28,
   "force": false,
+  "releaseDate": "2026-12-30",
   "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
   "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
-  "notes": "修复交卷后读分过早偶发显示 0 分的问题：改为优先取成绩详情的权威判分，并在判分未落库时轮询等待。"
+  "notes": "强制更新页新增标准化「本次更新内容」清单，升级前可核对本次变更明细。",
+  "changelog": [
+    {"type": "新增", "text": "强制更新拦截页新增「本次更新内容」清单，按新增、修复、优化分类展示目标版本变更明细，升级前可核对更新内容。"},
+    {"type": "优化", "text": "版本更新说明统一由发布配置 version.json 维护，后续发版无需修改程序即可同步展示变更说明。"}
+  ]
 }
