@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "3.3.5",
-  "minVersionCode": 27,
+  "versionCode": 28,
+  "versionName": "3.3.6",
+  "minVersionCode": 28,
   "force": false,
   "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
   "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
-  "notes": "版本更新测试：3.3.5（功能与 3.3 完全一致，仅刷新版本号）"
+  "notes": "修复交卷后读分过早偶发显示 0 分的问题：改为优先取成绩详情的权威判分，并在判分未落库时轮询等待。"
 }
