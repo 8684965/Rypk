@@ -1,14 +1,14 @@
 {
-  "versionCode": 29,
-  "versionName": "3.3.7",
+  "versionCode": 30,
+  "versionName": "3.3.8",
   "minVersionCode": 28,
   "force": false,
   "releaseDate": "2026-12-30",
   "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
   "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
-  "notes": "强制更新页新增标准化「本次更新内容」清单，升级前可核对本次变更明细。",
+  "notes": "统一版本发布标识，强制更新页展示与目标版本一致的更新清单。",
   "changelog": [
-    {"type": "新增", "text": "强制更新拦截页新增「本次更新内容」清单，按新增、修复、优化分类展示目标版本变更明细，升级前可核对更新内容。"},
-    {"type": "优化", "text": "版本更新说明统一由发布配置 version.json 维护，后续发版无需修改程序即可同步展示变更说明。"}
+    {"type": "优化", "text": "统一版本发布标识与强制更新页展示逻辑，升级前可准确核对目标版本及变更明细。"},
+    {"type": "优化", "text": "版本更新说明由发布配置统一维护，后续版本迭代无需修改程序即可同步展示变更内容。"}
   ]
 }
