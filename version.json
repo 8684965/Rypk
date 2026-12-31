@@ -1,14 +1,13 @@
 {
-  "versionCode": 34,
-  "versionName": "3.5",
-  "minVersionCode": 28,
+  "versionCode": 35,
+  "versionName": "3.6",
+  "minVersionCode": 35,
   "force": false,
   "releaseDate": "2026-12-31",
   "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
   "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
-  "notes": "启动检测到线上新版本即进入更新页并展示本次更新内容，未升级前每次打开都会提示。",
+  "notes": "例行版本迭代，保持启动检测与强制更新流程稳定运行。",
   "changelog": [
-    {"type": "调整", "text": "启动检查发现线上有新版本时直接进入更新页展示本次更新内容与下载入口，无需再手动点「检查更新」。"},
-    {"type": "优化", "text": "更新拦截缓存与启动判定同步适配自动提示，未升级前每次打开都会提示，升级完成后自动恢复正常使用。"}
+    {"type": "优化", "text": "例行版本迭代，保持启动检测与强制更新流程稳定运行。"}
   ]
 }
