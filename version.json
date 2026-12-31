@@ -1,14 +1,14 @@
 {
-  "versionCode": 32,
-  "versionName": "3.3.10",
+  "versionCode": 33,
+  "versionName": "3.4",
   "minVersionCode": 28,
   "force": false,
-  "releaseDate": "2026-12-30",
+  "releaseDate": "2026-12-31",
   "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
   "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
-  "notes": "三页切换加入跟手滑动与平滑过渡动画，消除生硬跳页。",
+  "notes": "修复答题结果弹窗日期与今日筛选的时区错位，统一按北京时间显示与判定。",
   "changelog": [
-    {"type": "优化", "text": "三页左右滑动改为跟手拖拽与松手平滑吸附/回弹动画，页面随手指实时位移，切换过渡自然连贯。"},
-    {"type": "优化", "text": "底部标签点击切换同步补充轻量位移动画；保留方向判定，与日志区及「我的」页的上下滚动互不干扰。"}
+    {"type": "修复", "text": "答题结果弹窗日期统一按北京时间展示，接口 UTC 时间正确换算，早晨定时任务成绩不再显示为前一天。"},
+    {"type": "修复", "text": "弹窗「今日答题得分」筛选改用北京时间当天窗口，与顶部统计口径一致，不再误判为最近一次成绩。"}
   ]
 }
