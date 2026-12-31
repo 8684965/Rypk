@@ -1,13 +1,15 @@
 {
-  "versionCode": 35,
-  "versionName": "3.6",
-  "minVersionCode": 35,
+  "versionCode": 36,
+  "versionName": "3.7",
+  "minVersionCode": 36,
   "force": false,
   "releaseDate": "2026-12-31",
   "apkUrl": "https://8684965.github.io/Rypk/souke.apk",
   "apkUrl2": "https://raw.githubusercontent.com/8684965/Rypk/main/souke.apk",
-  "notes": "例行版本迭代，保持启动检测与强制更新流程稳定运行。",
+  "notes": "优化答题结果弹窗排版与看课页布局，新增每日积分上限滑动条。",
   "changelog": [
-    {"type": "优化", "text": "例行版本迭代，保持启动检测与强制更新流程稳定运行。"}
+    {"type": "优化", "text": "答题结果弹窗小字重新排版，答对题数与时间、补充说明分行居中展示，不再占满整行。"},
+    {"type": "调整", "text": "看课页「正常播放 1x」与「2 倍速播放」按钮缩小并并列一行，布局更紧凑。"},
+    {"type": "新增", "text": "看课页新增「每日积分上限」滑动条，可在 0~100 间自由调节（默认 65 分，0 为不限），并同步作用于后台看课任务与日志。"}
   ]
 }
